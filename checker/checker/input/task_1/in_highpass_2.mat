@@ -500010,8 +500010,8 @@
 48000
 
 
-# name: low_pass_cutoff
+# name: high_pass_cutoff
 # type: scalar
-1000
+5000
 
 

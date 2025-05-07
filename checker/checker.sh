@@ -22,5 +22,11 @@ run()
 	echo "Total: $grade/100";
 }
 
+clean()
+{
+	rm -rf ./numerical_music ./recommendations ./robotzii
+}
+
 setup
 run
+clean

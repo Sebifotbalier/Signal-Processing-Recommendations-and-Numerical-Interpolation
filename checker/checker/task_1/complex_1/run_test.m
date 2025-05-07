@@ -8,17 +8,16 @@ function run_test()
     load("../../input/task_1/ref_complex_1.mat");
 
     sig3 = stereo_to_mono(sig3);
-    sig3_low = low_pass(sig3, fs3, low_pass_cutoff);
+    sig3_high = high_pass(sig3, fs3, high_pass_cutoff);
 
-    _sig3_low_rev = apply_reverb(sig3_low, impulse_response);
-    save "output.mat" _sig3_low_rev;
+    _sig3_high_rev = apply_reverb(sig3_low, impulse_response);
+    save "output.mat" _sig3_high_rev;
 
-    dsig = abs(_sig3_low_rev - sig3_low_rev);
+    dsig = abs(_sig3_high_rev - sig3_high_rev);
 
     is_sig_good = mean(dsig) < tol;
 
     fprintf(fout, "%d", is_sig_good);
 
     fclose(fout);
-endfunction
-
+end
