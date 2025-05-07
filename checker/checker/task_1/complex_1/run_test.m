@@ -10,7 +10,7 @@ function run_test()
     sig3 = stereo_to_mono(sig3);
     sig3_high = high_pass(sig3, fs3, high_pass_cutoff);
 
-    _sig3_high_rev = apply_reverb(sig3_low, impulse_response);
+    _sig3_high_rev = apply_reverb(sig3_high, impulse_response);
     save "output.mat" _sig3_high_rev;
 
     dsig = abs(_sig3_high_rev - sig3_high_rev);

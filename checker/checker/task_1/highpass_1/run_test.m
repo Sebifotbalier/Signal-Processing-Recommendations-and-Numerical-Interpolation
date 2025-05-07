@@ -7,7 +7,7 @@ function run_test()
     load("../../input/task_1/in_highpass_1.mat");
     load("../../input/task_1/ref_highpass_1.mat");
 
-    _sig2_highpass = low_pass(sig2, fs2, high_pass_cutoff);
+    _sig2_highpass = high_pass(sig2, fs2, high_pass_cutoff);
     save "output.mat" _sig2_highpass;
 
     dsig = abs(_sig2_highpass - sig2_highpass);

@@ -72,16 +72,11 @@
                 },
                 {
                     "name": "highpass_1",
-                    "test-score": 1,
+                    "test-score": 2,
                     "test-type": "exact"
                 },
                 {
                     "name": "highpass_2",
-                    "test-score": 1,
-                    "test-type": "exact"
-                },
-                {
-                    "name": "highpass_3",
                     "test-score": 3,
                     "test-type": "exact"
                 },
