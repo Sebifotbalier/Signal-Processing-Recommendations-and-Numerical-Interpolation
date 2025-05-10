@@ -4,7 +4,7 @@ function instrument_map = create_instruments(file, fs, num_instruments)
   for i = 1 : num_instruments
     line = fgetl(file);
     instruments(i, :) = strtrim(strsplit(line, ','));
-  endfor
+  end
 
   instrument_map = containers.Map('KeyType', 'char', 'ValueType', 'any');
 
@@ -20,6 +20,5 @@ function instrument_map = create_instruments(file, fs, num_instruments)
     osc = oscillator(freq, fs, duration, attack, decay, sustain, release);
 
     instrument_map(name) = osc;
-  endfor
-endfunction
-
+  end
+end

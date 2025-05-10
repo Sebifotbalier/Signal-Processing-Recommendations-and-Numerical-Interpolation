@@ -26,5 +26,4 @@ function [signal fs] = create_sound(filename)
   signal = pat1 + pat2;
   signal = signal(:);
   signal = signal / max(abs(signal));
-endfunction
-
+end

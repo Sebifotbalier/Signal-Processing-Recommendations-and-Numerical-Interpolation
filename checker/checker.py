@@ -347,7 +347,7 @@ def evaluate_all_test_groups(json_config):
     print(f"FINAL SCORE: {total_points}p / {max_points}p")
     if total_points == max_points:
         print("Congratulations, you did it!\n")
-    print("Up to 10p can be awarded for providing a good README and clean code!")
+    # print("Up to 10p can be awarded for providing a good README and clean code!")
     print("= " * 40, end="\n\n")
 
 

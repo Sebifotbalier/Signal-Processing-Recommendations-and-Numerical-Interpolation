@@ -7,5 +7,4 @@ function _ = plot_spectrogram(S, f, t, window_title)
   ylabel('Frequency (Hz)');
   title('Spectrogram');
   colormap('jet');
-endfunction
-
+end

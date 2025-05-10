@@ -42,7 +42,7 @@
                 },
                 {
                     "name": "spec_5",
-                    "test-score": 1,
+                    "test-score": 2,
                     "test-type": "exact"
                 },
                 {
@@ -72,12 +72,17 @@
                 },
                 {
                     "name": "highpass_1",
-                    "test-score": 2,
+                    "test-score": 4,
                     "test-type": "exact"
                 },
                 {
                     "name": "highpass_2",
-                    "test-score": 3,
+                    "test-score": 4,
+                    "test-type": "exact"
+                },
+                {
+                    "name": "highpass_3",
+                    "test-score": 4,
                     "test-type": "exact"
                 },
                 {
@@ -97,12 +102,12 @@
                 },
                 {
                     "name": "complex_1",
-                    "test-score": 3,
+                    "test-score": 4,
                     "test-type": "exact"
                 },
                 {
                     "name": "complex_2",
-                    "test-score": 3,
+                    "test-score": 4,
                     "test-type": "exact"
                 }
             ]
