@@ -500012,7 +500012,7 @@
 
 # name: high_pass_cutoff
 # type: scalar
-5000
+4500
 
 
 # name: impulse_response

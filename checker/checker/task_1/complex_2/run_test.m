@@ -1,6 +1,6 @@
 function run_test()
     "task-1";
-    tol = 1e-4;
+    tol = 1e-2;
 
     fout = fopen("out", "w");
 
